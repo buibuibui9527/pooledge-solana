@@ -1,0 +1,15 @@
+{
+  "name": "pooledge-solana",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solana LP Yield vs Impermanent Loss Planner (Raydium/Orca/Meteora) & Perpetual Funding/Basis Terminal powered by CoinGecko API + Solana Mainnet RPC.",
+  "scripts": {
+    "dev": "npx wrangler@3.114.17 dev",
+    "deploy": "npx wrangler@3.114.17 deploy",
+    "test": "node test/verify.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250214.0",
+    "typescript": "^5.7.3"
+  }
+}
